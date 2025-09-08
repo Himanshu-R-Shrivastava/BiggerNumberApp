@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.biggernumberdemo"
+    namespace = "com.example.biggernumberapp"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.biggernumberdemo"
+        applicationId = "com.example.biggernumberapp"
         minSdk = 21
         targetSdk = 34
         versionCode = 1

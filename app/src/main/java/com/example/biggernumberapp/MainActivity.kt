@@ -1,4 +1,4 @@
-package com.example.biggernumberdemo
+package com.example.biggernumberapp
 
 import android.graphics.Color
 import android.os.Bundle

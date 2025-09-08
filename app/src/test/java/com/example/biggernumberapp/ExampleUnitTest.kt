@@ -1,4 +1,4 @@
-package com.example.biggernumberdemo
+package com.example.biggernumberapp
 
 import org.junit.Test
 
